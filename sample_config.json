@@ -1,0 +1,76 @@
+{
+  "blocks": [
+    {
+      "id": "intro",
+      "tag": "h1",
+      "content": "Parametric Design Principles"
+    },
+    {
+      "id": "p1",
+      "tag": "p",
+      "content": "In the realm of ***high-precision*** document architecture, the position of every glyph is a function of the available safe-zone. By utilizing **decimal precision typology**, we move away from the 'good enough' approach of standard text rendering."
+    },
+    {
+      "id": "quote",
+      "tag": "blockquote",
+      "content": "Digital typography is not about placing characters; it is about managing the *white space* between them."
+    },
+    {
+      "id": "p2",
+      "tag": "p",
+      "content": "This engine allows for a **deterministic** fit. If the content is too long, the algorithm will execute up to 500 fitting cycles to find the optimal leading and space-after values to ensure your text hits the bottom margin with **perfect accuracy**."
+    }
+  ],
+  "styles": {
+    "h1": {
+      "fontSize": 24.5,
+      "leading": 1.1,
+      "spaceAfter": 24,
+      "shrinkPriority": 1,
+      "font": "Helvetica-Bold",
+      "boldEnabled": false,
+      "boldFont": "Helvetica-Bold",
+      "italicEnabled": false,
+      "italicFont": "Helvetica-Oblique",
+      "boldItalicEnabled": false,
+      "boldItalicFont": "Helvetica-BoldOblique"
+    },
+    "p": {
+      "fontSize": 11.25,
+      "leading": 1.45,
+      "spaceAfter": 10.5,
+      "shrinkPriority": 8,
+      "font": "Helvetica",
+      "boldEnabled": true,
+      "boldFont": "Helvetica-Bold",
+      "italicEnabled": true,
+      "italicFont": "Helvetica-Oblique",
+      "boldItalicEnabled": true,
+      "boldItalicFont": "Helvetica-BoldOblique"
+    },
+    "blockquote": {
+      "fontSize": 10.5,
+      "leading": 1.3,
+      "spaceAfter": 12,
+      "shrinkPriority": 5,
+      "font": "Times-Roman",
+      "boldEnabled": false,
+      "boldFont": "Times-Bold",
+      "italicEnabled": true,
+      "italicFont": "Times-Oblique",
+      "boldItalicEnabled": false,
+      "boldItalicFont": "Times-BoldItalic"
+    }
+  },
+  "width": 595.28,
+  "height": 841.89,
+  "margins": {
+    "top": 72,
+    "bottom": 72,
+    "left": 54,
+    "right": 54
+  },
+  "fitPriority": "whitespace",
+  "verticalJustify": true,
+  "baselineSnapping": true
+}

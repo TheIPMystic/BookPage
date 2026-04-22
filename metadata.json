@@ -1,0 +1,6 @@
+{
+  "name": "PixelPerfect PDF Renderer",
+  "description": "A high-precision PDF engine that uses a decimal leading algorithm and ghost-canvas simulation to fit text perfectly within a single page.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
